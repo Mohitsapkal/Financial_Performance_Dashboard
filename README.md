@@ -10,6 +10,7 @@ An end-to-end data analytics and business intelligence solution that transforms 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="MIT License" />
 </p>
 
 ---
@@ -336,4 +337,6 @@ Upon completion, the terminal displays the count of rows successfully loaded.
 
 ## 📜 License and Attribution
 
-Distributed under the MIT License. Developed for data engineering and business analytics demonstration purposes.
+**Author:** Mohit Sapkal
+
+Distributed under the [MIT License](LICENSE). This project is developed for data engineering and business analytics demonstration purposes.
